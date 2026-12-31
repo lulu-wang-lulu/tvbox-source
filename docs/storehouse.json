@@ -2,7 +2,31 @@
   "urls": [
     {
       "url": "https://raw.githubusercontent.com/lulu-wang-lulu/tvbox-source/main/docs/tvbox.json",
-      "name": "我的仓库"
+      "name": "我的影视仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json",
+      "name": "高天"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+      "name": "肥猫"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+      "name": "王二小"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
+      "name": "小盒子"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "name": "OK影视-道长"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/lyitv/tvbox/master/0827.json",
+      "name": "OK影视-FongMi"
     }
   ]
 }

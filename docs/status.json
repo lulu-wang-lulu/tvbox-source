@@ -1,28 +1,1794 @@
 {
-  "generated_at": "2026-12-31 22:11:20 +0800",
-  "sites": 1,
-  "lives": 0,
-  "parses": 0,
-  "spider": "",
+  "generated_at": "2026-12-31 23:29:23 +0800",
+  "sites": 157,
+  "by_type": {
+    "1": 16,
+    "3": 141
+  },
+  "lives": 12,
+  "parses": 20,
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c",
+  "other_jars": [
+    "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
+    "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169",
+    "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg;md5;a04d6d7aaf9256629c06116f457d8901",
+    "http://150.158.52.248/tgyg/spider.jar",
+    "https://raw.githubusercontent.com/lyitv/tvbox/master/jar/custom_spider.jar;md5;41c87635d7592069884a5dafa12acabe"
+  ],
   "sources": [
     {
-      "name": "自有CMS",
+      "name": "高天",
       "status": "ok",
-      "detail": "1 条",
-      "sites": 1
+      "detail": "单仓，地址 https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json",
+      "sites": 135
     },
     {
-      "name": "示例源A",
-      "status": "skip",
-      "detail": "enabled=false",
-      "sites": 0
+      "name": "肥猫",
+      "status": "ok",
+      "detail": "单仓，地址 https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+      "sites": 43
     },
     {
-      "name": "示例源B",
-      "status": "skip",
-      "detail": "enabled=false",
-      "sites": 0
+      "name": "王二小",
+      "status": "ok",
+      "detail": "单仓，地址 https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+      "sites": 99
+    },
+    {
+      "name": "小盒子",
+      "status": "ok",
+      "detail": "单仓，地址 https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json",
+      "sites": 123
+    },
+    {
+      "name": "OK影视-道长",
+      "status": "ok",
+      "detail": "单仓，地址 https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "sites": 158
+    },
+    {
+      "name": "OK影视-FongMi",
+      "status": "ok",
+      "detail": "单仓，地址 https://raw.githubusercontent.com/lyitv/tvbox/master/0827.json",
+      "sites": 33
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "name": "豆瓣",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "熊搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "预告片",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "Youtube",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "急救",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "TG频道搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "TG群组搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "本地",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "看球",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "88看球",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "310直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "企鹅",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "酷狗",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "KTV",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "音悦台",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "配置中心",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "资源分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "PikPak分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "影视分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "书籍分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "迅雷分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "夸克分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "115云盘分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "UC云盘分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "Samba分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "追剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "天天",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "南瓜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔滴",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "荐片",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "不太灵",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱看",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "迅雷吧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "美剧天天",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "SeedHub",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蚂蚁",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "快看",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "泥巴",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "星星",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "櫻花",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "巴士",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "獨播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "玩偶",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "表哥",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "老哥",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蜡笔",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "木偶哥哥网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "土豆网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小米网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "HDmoli",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "新视觉",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "高清网",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "音范丝",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "低端",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "美剧迷",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "皮皮虾",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘Ta",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "影巢",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "新6V",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "4KHDR",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "校长",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "团长",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "玩偶4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小盘盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "TG搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "影搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘友圈",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "88网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "皮卡搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "混合盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "秒搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "LIBVIO",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "大盘搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "千帆",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小云",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "云盘One",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "纸条",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小紙條",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "七夜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盤搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "找資源",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "易搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "云搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "趣盘搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "夸克盘搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小白",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "BT天堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "布谷4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "好恐怖",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "圣城1080",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "秋霞",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "VidHub",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "rarbt",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "文才",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "白嫖影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "黑狐影院",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "电影先生",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "麻衣影院",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "相声",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "评书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "4KHDR[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "MP4电影[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "电影港[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "酷吧[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "新版6v[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "美剧迷[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "低端[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "libvio[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "团长[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "dydhhy[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "97tvs[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "rrdyw[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "校长[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "人人搜[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "奇妙搜[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱盘搜[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "趣盘搜[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "meow搜[js]",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "夸克推送",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "推送",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "應用商店",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "QQ频道：肥猫宝贝",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "豆瓣预告",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "配置中心",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "网盘应用",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "游戏直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "闪电优汐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蜡笔影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "潮流APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "肥猫APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "干饭APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "光盘APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "行动APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "再来APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "一碗APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "韩圈 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "一起APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咕噜APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "金牌影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "天鹅APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "云播影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "荐片影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "火火影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "瓜子影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "厂长影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "360官源",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩合集",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "动漫巴士",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "方舟动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "番薯动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "急救教学",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "世纪音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "酷狗音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "明星MV",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "看球直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "瓜子体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "米搜网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘搜网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "儿童启蒙",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "少儿教育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小学课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "初中课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "高中课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "QQ频道：肥猫宝贝",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "【免费分享】",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "【更新日期:20261231】",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "配置中心",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "我的网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "花卷4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "玩偶4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "观影4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "七味4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘库4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "虎斑4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "木偶4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "多多4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "快影4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蜡笔4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "剧透4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "立播4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "原盘4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蜗牛4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘迷4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "逸动4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "韩剧秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "瓜子秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咕噜秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "独播秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "闪电秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "文才秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小枫秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "贱片秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "苹果秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "橘汁秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "下饭秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "师兄秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "粉猪秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "追剧秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "柚子秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "太奇秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "黄人秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "伊影秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "热播秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "伯伯秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱看采集",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "虎牙直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "斗鱼直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "漫短小红",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "漫剧小龙",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "漫剧小猫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "漫短小喜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "漫短小马",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "短剧好看",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "短剧小猫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "短剧星星",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "短剧小薇",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "共和动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "微微动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "稀饭动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "次元动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "魔都动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小云听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小红听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小马听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "悦庭听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱上听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "宝宝儿歌",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "贝贝儿歌",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "兔兔儿歌",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "跳舞教学",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "戏曲秒播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蜻蜓电台",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "KTV音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小酷音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "易听音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "酷听音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "轮回舞曲",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "飞球体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "瓜子体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "球通体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "八八体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咖啡体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "WWE体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "115分享",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "Emby4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "Emby0014K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "AlistDIY",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "WebDavDIY",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "VodDIY",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩合集",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩戏曲",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩歌曲",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "少儿教育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小学课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "初中课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "高中课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘搜综合",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "九七综合",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱盘综合",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "卡卡综合",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "全盘综合",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "推送",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "聚玩盒子-本接口免费-贩卖",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "体育直播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "荐片影视 磁力",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "123盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "至臻盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "多多盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "讴歌盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "二小盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "虎斑盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "傻样盘4k",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "瓜子影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咕噜1080",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "九合一版.py",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "各种豆采集",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "初见影视.py",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "指南免扫JX",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "雪狐影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "4k-av",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "全球丨影视榜单",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "配置 中心",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "本地 视频",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "新片 预告",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "热播 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "一起 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱看 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咕噜 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "布布 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "马猴 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "韩圈 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "剧圈 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "半日 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "天堂 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "橘汁 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "华谊 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "苹果 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蓝鹰 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蓝鸟 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "世界 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "魔方 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "王子 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "茉莉 APP",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 合集",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 视频",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "三六零 视频",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "玩偶 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "快映 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "木偶 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "闪电 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "多多 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "八零 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "虎斑 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "花卷 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "种子 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "123 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "指南 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱盼 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "移动 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "人人 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "即刻 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "双星 4K",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "七猫 短剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "河马 短剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "围观 短剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "好看 短剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "星芽 短剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "果果 短剧",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "飞娱 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "独播 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "厂长 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "金牌 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "骚火 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "枫叶 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "爱看 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "面包 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "永乐 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "1905 影视",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "番社 动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "双星 动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咕咕 动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "巴士 动漫",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "荐片 磁力",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "New6V 磁力",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "美剧迷 磁力",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "迅雷吧 磁力",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "阿里 云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "夸克 网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "UC 网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "百度 网盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "迅雷 云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "光鸭 云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "天翼 云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "123 云盘",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "觅盘 搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盘搜 搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "百酷 搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "酷乐 搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "鬼鬼 搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "趣盘 搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "88 看球",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "飞球 体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "瓜子 体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "咖啡 体育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "呦呦 DJ",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "蜻蜓 FM",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "世界 听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "堇夏 听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "博看 听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "戏曲 多多",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "童趣 儿童",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "兔小贝 儿童",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "贝乐虎 儿童",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 音乐",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 听书",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 相声",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 小品",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩 戏曲",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "少儿 教育",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "小学 课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "初中 课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "高中 课堂",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "急救 教学",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "养生 知识",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "手机 推送",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "商店",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "泥巴",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "星星",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "玩偶",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "賤賤",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "獨播",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "豆瓣",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "新6V",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "看球",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "櫻花",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "巴士",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "異界",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "哔哩貓",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "酷狗",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "本地",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "AList",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "WebDAV",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "JustLive",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "七夜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "易搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "雲搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盤搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "紙條搜",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "盤搜索",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "找資源",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "推送",
+      "reason": "jar 不匹配（需要另一个 spider）"
+    },
+    {
+      "name": "海外看",
+      "reason": "重复线路"
+    },
+    {
+      "name": "暴風",
+      "reason": "重复线路"
+    },
+    {
+      "name": "索尼",
+      "reason": "重复线路"
+    },
+    {
+      "name": "快帆",
+      "reason": "重复线路"
+    },
+    {
+      "name": "量子",
+      "reason": "重复线路"
+    },
+    {
+      "name": "非凡",
+      "reason": "重复线路"
+    },
+    {
+      "name": "海外看",
+      "reason": "失效：certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+    },
+    {
+      "name": "索尼",
+      "reason": "失效：空响应"
+    },
+    {
+      "name": "快帆",
+      "reason": "失效：Name or service not known"
+    },
+    {
+      "name": "乐视",
+      "reason": "失效：No address associated with hostname"
+    },
+    {
+      "name": "影视 天涯",
+      "reason": "失效：空响应"
+    },
+    {
+      "name": "影视 非凡[直连]",
+      "reason": "失效：Forbidden"
+    },
+    {
+      "name": "影视 索尼[直连]",
+      "reason": "失效：空响应"
+    },
+    {
+      "name": "影视 率率[直连]",
+      "reason": "失效：空响应"
+    }
+  ]
 }
