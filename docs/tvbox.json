@@ -91,6 +91,40 @@
       "key": "s5"
     },
     {
+      "name": "影视 非凡[直连]",
+      "type": 1,
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "记录片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫"
+      ],
+      "key": "s6"
+    },
+    {
       "name": "影视 尤酷[直连]",
       "type": 1,
       "api": "https://api.ukuapi88.com/api.php/provide/vod/",
@@ -121,7 +155,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
-      "key": "s6"
+      "key": "s7"
     },
     {
       "name": "影视 极速[直连]",
@@ -164,7 +198,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
-      "key": "s7"
+      "key": "s8"
     },
     {
       "name": "影视 建安",
@@ -179,7 +213,7 @@
       "filterable": 1,
       "changeable": 1,
       "playerType": 2,
-      "key": "s8"
+      "key": "s9"
     },
     {
       "name": "百度",
@@ -205,7 +239,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0"
       },
-      "key": "s9"
+      "key": "s10"
     },
     {
       "name": "影视 暴風[直连]",
@@ -213,7 +247,7 @@
       "api": "https://apibfzy.com/api.php/provide/vod/",
       "searchable": 1,
       "changeable": 1,
-      "key": "s10"
+      "key": "s11"
     },
     {
       "name": "影视 巨量",
@@ -223,7 +257,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s11"
+      "key": "s12"
     },
     {
       "name": "影视 无尽",
@@ -233,7 +267,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s12"
+      "key": "s13"
     },
     {
       "name": "影视 魔都",
@@ -243,7 +277,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s13"
+      "key": "s14"
     },
     {
       "name": "影视 360",
@@ -253,7 +287,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s14"
+      "key": "s15"
     },
     {
       "name": "影视 最大",
@@ -263,7 +297,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s15"
+      "key": "s16"
     },
     {
       "name": "搜索 豆瓣",
@@ -272,7 +306,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "changeable": 0,
-      "key": "s16"
+      "key": "s17"
     },
     {
       "name": "配置 中心",
@@ -285,20 +319,20 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "key": "s17"
+      "key": "s18"
     },
     {
       "name": "本地 视频",
       "type": 3,
       "api": "csp_LocalFile",
-      "key": "s18"
+      "key": "s19"
     },
     {
       "name": "新片 预告",
       "type": 3,
       "api": "csp_YGP",
       "searchable": 0,
-      "key": "s19"
+      "key": "s20"
     },
     {
       "name": "新闪雷 MP4",
@@ -307,7 +341,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
       },
-      "key": "s20"
+      "key": "s21"
     },
     {
       "name": "飞宇影院",
@@ -324,7 +358,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
       },
-      "key": "s21"
+      "key": "s22"
     },
     {
       "name": "茶杯狐 cupfox.in",
@@ -337,7 +371,7 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
       },
-      "key": "s22"
+      "key": "s23"
     },
     {
       "name": "ITalkBB 外",
@@ -347,7 +381,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s23"
+      "key": "s24"
     },
     {
       "name": "欧乐影院 外",
@@ -357,7 +391,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s24"
+      "key": "s25"
     },
     {
       "name": "华数 影视",
@@ -367,7 +401,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s25"
+      "key": "s26"
     },
     {
       "name": "华谊 影视",
@@ -377,7 +411,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s26"
+      "key": "s27"
     },
     {
       "name": "嘀嗒影视",
@@ -387,7 +421,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s27"
+      "key": "s28"
     },
     {
       "name": "TVB云播",
@@ -397,14 +431,14 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s28"
+      "key": "s29"
     },
     {
       "name": "红果 短剧",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/红果短剧.py",
       "genre": "shortdrama",
-      "key": "s29"
+      "key": "s30"
     },
     {
       "name": "金陵 影视",
@@ -414,7 +448,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "key": "s30"
+      "key": "s31"
     },
     {
       "name": "懂片帝 AI",
@@ -424,7 +458,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s31"
+      "key": "s32"
     },
     {
       "name": "厂长 影视",
@@ -434,7 +468,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s32"
+      "key": "s33"
     },
     {
       "name": "iKanPP 外",
@@ -444,7 +478,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s33"
+      "key": "s34"
     },
     {
       "name": "咕噜 APP",
@@ -453,7 +487,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "key": "s34"
+      "key": "s35"
     },
     {
       "name": "毒舌 电影",
@@ -463,7 +497,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s35"
+      "key": "s36"
     },
     {
       "name": "可可 影视",
@@ -473,7 +507,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s36"
+      "key": "s37"
     },
     {
       "name": "阳光 影视",
@@ -483,7 +517,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s37"
+      "key": "s38"
     },
     {
       "name": "番茄 动漫",
@@ -493,7 +527,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s38"
+      "key": "s39"
     },
     {
       "name": "饭团 影视",
@@ -503,7 +537,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s39"
+      "key": "s40"
     },
     {
       "name": "热播 APP",
@@ -515,7 +549,7 @@
       "ext": {
         "url": "http://v.rbotv.cn"
       },
-      "key": "s40"
+      "key": "s41"
     },
     {
       "name": "一起 APP",
@@ -524,7 +558,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "key": "s41"
+      "key": "s42"
     },
     {
       "name": "天鹅 APP",
@@ -533,7 +567,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "key": "s42"
+      "key": "s43"
     },
     {
       "name": "看么 APP",
@@ -542,7 +576,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "key": "s43"
+      "key": "s44"
     },
     {
       "name": "韩圈 APP",
@@ -551,7 +585,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "key": "s44"
+      "key": "s45"
     },
     {
       "name": "多多 APP",
@@ -568,7 +602,7 @@
         "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "web-sign": "ddtvf65f3a83d8d9ad6f"
       },
-      "key": "s45"
+      "key": "s46"
     },
     {
       "name": "师兄 APP",
@@ -586,7 +620,7 @@
         "platform_version": "TP1A.220624.014",
         "user_agent": "Dart/3.11 (dart:io)"
       },
-      "key": "s46"
+      "key": "s47"
     },
     {
       "name": "剧圈 APP",
@@ -600,7 +634,7 @@
         "buildNumber": "2002",
         "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
       },
-      "key": "s47"
+      "key": "s48"
     },
     {
       "name": "半日 APP",
@@ -614,7 +648,7 @@
         "buildNumber": "2001",
         "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "key": "s48"
+      "key": "s49"
     },
     {
       "name": "天堂 APP",
@@ -634,7 +668,7 @@
         "version": "3.0.0.7",
         "decrypt": "1"
       },
-      "key": "s49"
+      "key": "s50"
     },
     {
       "name": "橘汁 APP",
@@ -654,7 +688,7 @@
         "version": "3.0.7.0",
         "decrypt": "1"
       },
-      "key": "s50"
+      "key": "s51"
     },
     {
       "name": "华谊 APP",
@@ -674,7 +708,7 @@
         "version": "6.0.0.1",
         "decrypt": "0"
       },
-      "key": "s51"
+      "key": "s52"
     },
     {
       "name": "苹果 APP",
@@ -694,7 +728,7 @@
         "version": "1.0.0.3",
         "decrypt": "1"
       },
-      "key": "s52"
+      "key": "s53"
     },
     {
       "name": "蓝鹰 APP",
@@ -709,7 +743,7 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "key": "s53"
+      "key": "s54"
     },
     {
       "name": "蓝鸟 APP",
@@ -724,7 +758,7 @@
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       },
-      "key": "s54"
+      "key": "s55"
     },
     {
       "name": "星梦 APP",
@@ -737,7 +771,7 @@
         "dataKey": "29f93259f461f29c",
         "dataIv": "29f93259f461f29c"
       },
-      "key": "s55"
+      "key": "s56"
     },
     {
       "name": "茉莉 APP",
@@ -751,7 +785,7 @@
         "dataIv": "88689667dce61725",
         "ua": "ExoPlayerLib/2.18.1"
       },
-      "key": "s56"
+      "key": "s57"
     },
     {
       "name": "ACFun 合集",
@@ -765,7 +799,7 @@
         "type": "rect",
         "ratio": 1.433
       },
-      "key": "s57"
+      "key": "s58"
     },
     {
       "name": "哔哩 合集",
@@ -783,7 +817,7 @@
         "n": "哔哩合集",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "key": "s58"
+      "key": "s59"
     },
     {
       "name": "哔哩 视频",
@@ -800,7 +834,7 @@
       "ext": {
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
-      "key": "s59"
+      "key": "s60"
     },
     {
       "name": "玩偶 4K",
@@ -819,7 +853,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s60"
+      "key": "s61"
     },
     {
       "name": "快映 4K",
@@ -836,7 +870,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s61"
+      "key": "s62"
     },
     {
       "name": "木偶 4K",
@@ -855,7 +889,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s62"
+      "key": "s63"
     },
     {
       "name": "闪电 4K",
@@ -872,7 +906,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s63"
+      "key": "s64"
     },
     {
       "name": "多多 4K",
@@ -890,7 +924,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s64"
+      "key": "s65"
     },
     {
       "name": "虎斑 4K",
@@ -907,7 +941,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s65"
+      "key": "s66"
     },
     {
       "name": "花卷 4K",
@@ -924,7 +958,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s66"
+      "key": "s67"
     },
     {
       "name": "种子 4K",
@@ -940,7 +974,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s67"
+      "key": "s68"
     },
     {
       "name": "七味 4K",
@@ -958,7 +992,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s68"
+      "key": "s69"
     },
     {
       "name": "立播 4K",
@@ -974,7 +1008,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s69"
+      "key": "s70"
     },
     {
       "name": "指南 4K",
@@ -988,7 +1022,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s70"
+      "key": "s71"
     },
     {
       "name": "茉莉 4K",
@@ -1003,7 +1037,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s71"
+      "key": "s72"
     },
     {
       "name": "泡沫 4K",
@@ -1021,7 +1055,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s72"
+      "key": "s73"
     },
     {
       "name": "六维 4K",
@@ -1036,7 +1070,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s73"
+      "key": "s74"
     },
     {
       "name": "港湾 4K",
@@ -1051,7 +1085,7 @@
         ]
       },
       "timeout": 60,
-      "key": "s74"
+      "key": "s75"
     },
     {
       "name": "搬运 4K",
@@ -1060,7 +1094,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "key": "s75"
+      "key": "s76"
     },
     {
       "name": "爱盼 4K",
@@ -1069,7 +1103,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "key": "s76"
+      "key": "s77"
     },
     {
       "name": "移动 4K",
@@ -1078,7 +1112,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60,
-      "key": "s77"
+      "key": "s78"
     },
     {
       "name": "即刻 4K",
@@ -1091,7 +1125,7 @@
         "type": "list"
       },
       "timeout": 60,
-      "key": "s78"
+      "key": "s79"
     },
     {
       "name": "双星 4K",
@@ -1104,7 +1138,7 @@
         "type": "list"
       },
       "timeout": 60,
-      "key": "s79"
+      "key": "s80"
     },
     {
       "name": "卡卡 4K",
@@ -1117,67 +1151,67 @@
         "type": "list"
       },
       "timeout": 60,
-      "key": "s80"
+      "key": "s81"
     },
     {
       "name": "七猫 短剧",
       "type": 3,
       "api": "csp_ShortQimao",
       "genre": "shortdrama",
-      "key": "s81"
+      "key": "s82"
     },
     {
       "name": "河马 短剧",
       "type": 3,
       "api": "csp_ShortHema",
       "genre": "shortdrama",
-      "key": "s82"
+      "key": "s83"
     },
     {
       "name": "围观 短剧",
       "type": 3,
       "api": "csp_ShortWeiguan",
       "genre": "shortdrama",
-      "key": "s83"
+      "key": "s84"
     },
     {
       "name": "好看 短剧",
       "type": 3,
       "api": "csp_ShortHaokan",
       "genre": "shortdrama",
-      "key": "s84"
+      "key": "s85"
     },
     {
       "name": "星芽 短剧",
       "type": 3,
       "api": "csp_ShortXingya",
       "genre": "shortdrama",
-      "key": "s85"
+      "key": "s86"
     },
     {
       "name": "看剧 影视",
       "type": 3,
       "api": "csp_KanJuAI",
-      "key": "s86"
+      "key": "s87"
     },
     {
       "name": "星辰 影视",
       "type": 3,
       "api": "csp_XingChen",
-      "key": "s87"
+      "key": "s88"
     },
     {
       "name": "旺旺 影视",
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
-      "key": "s88"
+      "key": "s89"
     },
     {
       "name": "独播 影视",
       "type": 3,
       "api": "csp_Duboku",
-      "key": "s89"
+      "key": "s90"
     },
     {
       "name": "瓜子 影视",
@@ -1196,14 +1230,14 @@
           "https://gzapi.unggfd5u.com"
         ]
       },
-      "key": "s90"
+      "key": "s91"
     },
     {
       "name": "金牌 影视",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-      "key": "s91"
+      "key": "s92"
     },
     {
       "name": "爱看 影视",
@@ -1212,7 +1246,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "key": "s92"
+      "key": "s93"
     },
     {
       "name": "1905 影视",
@@ -1221,7 +1255,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
-      "key": "s93"
+      "key": "s94"
     },
     {
       "name": "番社 动漫",
@@ -1248,7 +1282,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s94"
+      "key": "s95"
     },
     {
       "name": "微微 动漫",
@@ -1256,7 +1290,7 @@
       "api": "csp_AnimeVivy",
       "searchable": 1,
       "quickSearch": 1,
-      "key": "s95"
+      "key": "s96"
     },
     {
       "name": "稀饭 动漫",
@@ -1264,7 +1298,7 @@
       "api": "csp_AnimeXifan",
       "searchable": 1,
       "quickSearch": 1,
-      "key": "s96"
+      "key": "s97"
     },
     {
       "name": "巴士 动漫",
@@ -1272,7 +1306,7 @@
       "api": "csp_AnimeBashi",
       "searchable": 1,
       "quickSearch": 1,
-      "key": "s97"
+      "key": "s98"
     },
     {
       "name": "吉里 动漫",
@@ -1280,7 +1314,7 @@
       "api": "csp_AnimeGiri",
       "searchable": 1,
       "quickSearch": 1,
-      "key": "s98"
+      "key": "s99"
     },
     {
       "name": "花子 动漫",
@@ -1288,7 +1322,7 @@
       "api": "csp_AnimeHuazi",
       "searchable": 1,
       "quickSearch": 1,
-      "key": "s99"
+      "key": "s100"
     },
     {
       "name": "漫国 动漫",
@@ -1296,7 +1330,7 @@
       "api": "csp_AnimeGHG",
       "searchable": 1,
       "quickSearch": 1,
-      "key": "s100"
+      "key": "s101"
     },
     {
       "name": "荐片 磁力",
@@ -1307,7 +1341,7 @@
           "https://www.zxfmj.com"
         ]
       },
-      "key": "s101"
+      "key": "s102"
     },
     {
       "name": "美剧迷 磁力",
@@ -1316,7 +1350,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "key": "s102"
+      "key": "s103"
     },
     {
       "name": "迅雷吧 磁力",
@@ -1326,7 +1360,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://xunlei8.me",
-      "key": "s103"
+      "key": "s104"
     },
     {
       "name": "阿里 云盘",
@@ -1339,7 +1373,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s104"
+      "key": "s105"
     },
     {
       "name": "夸克 网盘",
@@ -1352,7 +1386,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s105"
+      "key": "s106"
     },
     {
       "name": "UC 网盘",
@@ -1365,7 +1399,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s106"
+      "key": "s107"
     },
     {
       "name": "百度 网盘",
@@ -1378,7 +1412,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s107"
+      "key": "s108"
     },
     {
       "name": "迅雷 云盘",
@@ -1391,7 +1425,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s108"
+      "key": "s109"
     },
     {
       "name": "光鸭 云盘",
@@ -1404,7 +1438,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s109"
+      "key": "s110"
     },
     {
       "name": "天翼 云盘",
@@ -1417,7 +1451,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s110"
+      "key": "s111"
     },
     {
       "name": "123 云盘",
@@ -1430,7 +1464,7 @@
         "type": "list",
         "ratio": 1.433
       },
-      "key": "s111"
+      "key": "s112"
     },
     {
       "name": "觅盘 搜索",
@@ -1440,7 +1474,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "key": "s112"
+      "key": "s113"
     },
     {
       "name": "盘搜 搜索",
@@ -1450,7 +1484,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "key": "s113"
+      "key": "s114"
     },
     {
       "name": "酷乐 搜索",
@@ -1460,7 +1494,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "key": "s114"
+      "key": "s115"
     },
     {
       "name": "百酷 搜索",
@@ -1470,7 +1504,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "key": "s115"
+      "key": "s116"
     },
     {
       "name": "趣盘 搜索",
@@ -1480,7 +1514,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "key": "s116"
+      "key": "s117"
     },
     {
       "name": "鬼鬼 搜索",
@@ -1490,7 +1524,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "timeout": 60,
-      "key": "s117"
+      "key": "s118"
     },
     {
       "name": "88 看球",
@@ -1502,7 +1536,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s118"
+      "key": "s119"
     },
     {
       "name": "飞球 体育",
@@ -1514,7 +1548,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s119"
+      "key": "s120"
     },
     {
       "name": "瓜子 体育",
@@ -1526,7 +1560,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s120"
+      "key": "s121"
     },
     {
       "name": "咖啡 体育",
@@ -1538,7 +1572,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s121"
+      "key": "s122"
     },
     {
       "name": "球通 体育",
@@ -1550,7 +1584,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s122"
+      "key": "s123"
     },
     {
       "name": "呦呦 DJ",
@@ -1562,7 +1596,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s123"
+      "key": "s124"
     },
     {
       "name": "蜻蜓 FM",
@@ -1574,7 +1608,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s124"
+      "key": "s125"
     },
     {
       "name": "听友 听书",
@@ -1586,7 +1620,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s125"
+      "key": "s126"
     },
     {
       "name": "世界 听书",
@@ -1595,7 +1629,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s126"
+      "key": "s127"
     },
     {
       "name": "堇夏 听书",
@@ -1608,7 +1642,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s127"
+      "key": "s128"
     },
     {
       "name": "博看 听书",
@@ -1620,7 +1654,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s128"
+      "key": "s129"
     },
     {
       "name": "戏曲 多多",
@@ -1632,7 +1666,7 @@
       "style": {
         "type": "list"
       },
-      "key": "s129"
+      "key": "s130"
     },
     {
       "name": "兔小贝 儿童",
@@ -1645,7 +1679,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s130"
+      "key": "s131"
     },
     {
       "name": "贝乐虎 儿童",
@@ -1658,7 +1692,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s131"
+      "key": "s132"
     },
     {
       "name": "哔哩 音乐",
@@ -1675,7 +1709,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s132"
+      "key": "s133"
     },
     {
       "name": "哔哩 听书",
@@ -1692,7 +1726,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s133"
+      "key": "s134"
     },
     {
       "name": "哔哩 相声",
@@ -1709,7 +1743,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s134"
+      "key": "s135"
     },
     {
       "name": "哔哩 小品",
@@ -1726,7 +1760,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s135"
+      "key": "s136"
     },
     {
       "name": "哔哩 戏曲",
@@ -1743,7 +1777,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s136"
+      "key": "s137"
     },
     {
       "name": "少儿 教育",
@@ -1760,7 +1794,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s137"
+      "key": "s138"
     },
     {
       "name": "小学 课堂",
@@ -1777,7 +1811,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s138"
+      "key": "s139"
     },
     {
       "name": "初中 课堂",
@@ -1794,7 +1828,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s139"
+      "key": "s140"
     },
     {
       "name": "高中 课堂",
@@ -1811,7 +1845,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s140"
+      "key": "s141"
     },
     {
       "name": "急救 教学",
@@ -1825,7 +1859,7 @@
         "ratio": 3.8
       },
       "gridview": "0-0-4.1",
-      "key": "s141"
+      "key": "s142"
     },
     {
       "name": "养生 知识",
@@ -1838,7 +1872,7 @@
         "type": "rect",
         "ratio": 1.618
       },
-      "key": "s142"
+      "key": "s143"
     },
     {
       "name": "网飞猫",
@@ -1848,49 +1882,49 @@
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 1,
-      "key": "s143"
+      "key": "s144"
     },
     {
       "name": "官源 360",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/360影视.js",
-      "key": "s144"
+      "key": "s145"
     },
     {
       "name": "官源 芒果",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/百忙无果.js",
-      "key": "s145"
+      "key": "s146"
     },
     {
       "name": "官源 腾讯",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/腾云驾雾.js",
-      "key": "s146"
+      "key": "s147"
     },
     {
       "name": "官源 爱奇艺",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/奇珍异兽.js",
-      "key": "s147"
+      "key": "s148"
     },
     {
       "name": "官源 优酷",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/优酷.js",
-      "key": "s148"
+      "key": "s149"
     },
     {
       "name": "动漫 去看吧",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/去看吧.js",
-      "key": "s149"
+      "key": "s150"
     },
     {
       "name": "音频 A8音乐",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/A8音乐.js",
-      "key": "s150"
+      "key": "s151"
     },
     {
       "name": "音频 DJ音乐",
@@ -1901,14 +1935,14 @@
         "type": "rect",
         "ratio": 1
       },
-      "key": "s151"
+      "key": "s152"
     },
     {
       "name": "广播 蜻蜓FM",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/蜻蜓FM.js",
       "changeable": 0,
-      "key": "s152"
+      "key": "s153"
     },
     {
       "name": "听书 博看听书",
@@ -1919,14 +1953,14 @@
         "type": "rect",
         "ratio": 1
       },
-      "key": "s153"
+      "key": "s154"
     },
     {
       "name": "聚合 酷6网",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/酷6网.js",
       "changeable": 0,
-      "key": "s154"
+      "key": "s155"
     },
     {
       "name": "聚合 网易公版",
@@ -1937,7 +1971,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "key": "s155"
+      "key": "s156"
     },
     {
       "name": "手机推送",
@@ -1946,7 +1980,7 @@
       "searchable": 0,
       "filterable": 0,
       "changeable": 0,
-      "key": "s156"
+      "key": "s157"
     }
   ],
   "lives": [
