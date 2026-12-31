@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-31 21:58:13 +0800",
+  "sites": 1,
+  "lives": 0,
+  "parses": 0,
+  "spider": "",
+  "sources": [
+    {
+      "name": "自有CMS",
+      "status": "ok",
+      "detail": "1 条",
+      "sites": 1
+    },
+    {
+      "name": "示例源A",
+      "status": "skip",
+      "detail": "enabled=false",
+      "sites": 0
+    },
+    {
+      "name": "示例源B",
+      "status": "skip",
+      "detail": "enabled=false",
+      "sites": 0
+    }
+  ],
+  "removed": []
+}
