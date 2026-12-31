@@ -1,0 +1,46 @@
+{
+  "_说明": "这是唯一需要你改的文件。repos 填别人做好的单仓/多仓 JSON，cms 填苹果CMS采集接口，lives 填直播列表。urls 按主地址在前、备用在后排列。",
+
+  "storehouse_name": "我的仓库",
+  "base_url": "",
+  "spider": "",
+
+  "repos": [
+    {
+      "id": "gao",
+      "name": "示例源A",
+      "enabled": false,
+      "urls": [
+        "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json",
+        "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/0821.json"
+      ]
+    },
+    {
+      "id": "local",
+      "name": "示例源B",
+      "enabled": false,
+      "urls": [
+        "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/docs/tvbox.json"
+      ]
+    }
+  ],
+
+  "cms": [
+    {
+      "name": "极速资源",
+      "api": "https://jszyapi.com/api.php/provide/vod/"
+    }
+  ],
+
+  "lives": [],
+
+  "parses": [],
+
+  "filters": {
+    "probe": true,
+    "probe_timeout": 8,
+    "probe_workers": 16,
+    "max_sites": 400,
+    "block_keywords": ["福利", "成人", "18+", "18禁", "伦理"]
+  }
+}
