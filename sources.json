@@ -1,0 +1,75 @@
+{
+  "_说明": "这是唯一需要你改的文件。repos 填别人做好的单仓/多仓 JSON，cms 填苹果CMS采集接口，lives 填直播列表。urls 按主地址在前、备用在后排列。",
+  "storehouse_name": "我的影视仓",
+  "base_url": "",
+  "spider": "",
+  "spider_repo": "",
+  "max_upstreams": 6,
+  "repos": [
+    {
+      "id": "gao0825",
+      "name": "高天",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json"
+      ]
+    },
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json"
+      ]
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json"
+      ]
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/xiaohezi.json"
+      ]
+    },
+    {
+      "id": "qistjsm",
+      "name": "OK影视-道长",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+      ]
+    },
+    {
+      "id": "lyitv0827",
+      "name": "OK影视-FongMi",
+      "enabled": true,
+      "urls": [
+        "https://raw.githubusercontent.com/lyitv/tvbox/master/0827.json"
+      ]
+    }
+  ],
+  "cms": [],
+  "lives": [],
+  "parses": [],
+  "filters": {
+    "probe": true,
+    "probe_timeout": 8,
+    "probe_workers": 16,
+    "max_sites": 200,
+    "max_jar_sites": 150,
+    "block_keywords": [
+      "福利",
+      "成人",
+      "18+",
+      "18禁",
+      "伦理"
+    ]
+  }
+}
