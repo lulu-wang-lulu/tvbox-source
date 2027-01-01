@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01 06:26:17 +0800",
-  "sites": 158,
+  "generated_at": "2027-01-01 19:54:54 +0800",
+  "sites": 152,
   "by_type": {
-    "1": 17,
-    "3": 141
+    "1": 16,
+    "3": 136
   },
   "lives": 12,
   "parses": 20,
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;551f688cb0134219eb6bb5a56ee18d5c",
+  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;9567b2b794a36cb28f2a8089a521a069",
   "other_jars": [
     "https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
     "https://img2.gelonghui.com/library/2e31d-a1b808f2-ce56-45fc-9747-9dc825f41d63.png;md5;2e31d0d5a96f6af940d1e9f6d926b169",
@@ -44,7 +44,7 @@
       "name": "OK影视-道长",
       "status": "ok",
       "detail": "单仓，地址 https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "sites": 158
+      "sites": 153
     },
     {
       "name": "OK影视-FongMi",
@@ -1785,6 +1785,15 @@
     {
       "name": "影视 率率[直连]",
       "reason": "失效：空响应"
+    },
+    {
+      "name": "百度",
+      "reason": "失效：The read operation timed out"
     }
-  ]
+  ],
+  "lite": {
+    "sites": 60,
+    "lives": 6,
+    "parses": 5
+  }
 }

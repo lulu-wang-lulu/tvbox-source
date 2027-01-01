@@ -5,6 +5,10 @@
       "name": "我的影视仓"
     },
     {
+      "url": "https://raw.githubusercontent.com/lulu-wang-lulu/tvbox-source/main/docs/tvbox_lite.json",
+      "name": "我的影视仓·精简"
+    },
+    {
       "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/0825.json",
       "name": "高天"
     },
