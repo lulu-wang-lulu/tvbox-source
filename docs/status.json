@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01 19:54:54 +0800",
-  "sites": 152,
+  "generated_at": "2027-01-02 06:23:23 +0800",
+  "sites": 153,
   "by_type": {
-    "1": 16,
+    "1": 17,
     "3": 136
   },
   "lives": 12,
@@ -1785,10 +1785,6 @@
     {
       "name": "影视 率率[直连]",
       "reason": "失效：空响应"
-    },
-    {
-      "name": "百度",
-      "reason": "失效：The read operation timed out"
     }
   ],
   "lite": {

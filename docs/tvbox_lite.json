@@ -2,43 +2,6 @@
   "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
   "sites": [
     {
-      "name": "影视 非凡[直连]",
-      "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
-      "searchable": 1,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "香港剧",
-        "韩国剧",
-        "欧美剧",
-        "记录片",
-        "台湾剧",
-        "日本剧",
-        "海外剧",
-        "泰国剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫"
-      ],
-      "key": "s0",
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0
-    },
-    {
       "name": "影视 尤酷[直连]",
       "type": 1,
       "api": "https://api.ukuapi88.com/api.php/provide/vod/",
@@ -69,10 +32,27 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
-      "key": "s1",
+      "key": "s0",
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0
+    },
+    {
+      "name": "影视 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "动漫",
+        "综艺",
+        "纪录片"
+      ],
+      "key": "s1"
     },
     {
       "name": "影视 最大",
@@ -85,16 +65,6 @@
       "key": "s2"
     },
     {
-      "name": "影视 无尽",
-      "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "key": "s3"
-    },
-    {
       "name": "影视 魔都",
       "type": 1,
       "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
@@ -102,7 +72,28 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
+      "key": "s3"
+    },
+    {
+      "name": "影视 无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
       "key": "s4"
+    },
+    {
+      "name": "影视 电影天堂",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "playerType": 2,
+      "key": "s5"
     },
     {
       "name": "影视 极速[直连]",
@@ -145,10 +136,31 @@
       "header": {
         "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0 Mobile/15E148 Safari/604.1"
       },
-      "key": "s5",
+      "key": "s6",
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0
+    },
+    {
+      "name": "暴風",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod",
+      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
+      "searchable": 1,
+      "changeable": 1,
+      "key": "s7",
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "name": "影视 暴風[直连]",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "changeable": 1,
+      "key": "s8",
+      "quickSearch": 1,
+      "filterable": 0
     },
     {
       "name": "影视 量子[直连]",
@@ -182,48 +194,10 @@
         "港台动漫",
         "海外动漫"
       ],
-      "key": "s6",
+      "key": "s9",
       "quickSearch": 1,
       "filterable": 0,
       "changeable": 0
-    },
-    {
-      "name": "影视 暴風[直连]",
-      "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "changeable": 1,
-      "key": "s7",
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "name": "影视 星光4K[直连]",
-      "type": 1,
-      "api": "https://xkykmovie.com/api/maccms",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "categories": [
-        "电影",
-        "电视剧",
-        "动漫",
-        "综艺",
-        "纪录片"
-      ],
-      "key": "s8"
-    },
-    {
-      "name": "暴風",
-      "type": 1,
-      "api": "https://bfzyapi.com/api.php/provide/vod",
-      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
-      "searchable": 1,
-      "changeable": 1,
-      "key": "s9",
-      "quickSearch": 1,
-      "filterable": 0
     },
     {
       "name": "影视 建安",
@@ -241,15 +215,41 @@
       "key": "s10"
     },
     {
-      "name": "影视 电影天堂",
+      "name": "影视 非凡[直连]",
       "type": 1,
-      "api": "https://api.dyttcj.com/api.php/provide/vod",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
       "searchable": 1,
+      "categories": [
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片",
+        "国产剧",
+        "香港剧",
+        "韩国剧",
+        "欧美剧",
+        "记录片",
+        "台湾剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫"
+      ],
+      "key": "s11",
       "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "playerType": 2,
-      "key": "s11"
+      "filterable": 0,
+      "changeable": 0
     },
     {
       "name": "哔哩 合集",
