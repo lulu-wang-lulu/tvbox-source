@@ -17,6 +17,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -138,6 +139,16 @@ def pick_from_json(d, base):
         for k in ("api", "ext", "jar", "logo"):
             if k in s:
                 s[k] = resolve_ext(base, s[k]) if k == "ext" else resolve(base, s[k])
+    for l in lives:
+        for k in ("url", "logo"):
+            if k in l:
+                l[k] = resolve(base, l[k])
+    for p in parses:
+        if "url" in p:
+            p["url"] = resolve(base, p["url"])
+        t = p.get("type")
+        if isinstance(t, str) and t.strip().isdigit():
+            p["type"] = int(t.strip())
     return sites, lives, parses, spider
 
 
@@ -220,7 +231,7 @@ def cms_site(entry):
 # 线路体检
 # --------------------------------------------------------------------------
 def probe(site, timeout):
-    """只有 type 0/1 的标准接口能探活；爬虫类需要 jar，跳过。"""
+    """只有 type 0/1 的标准接口能探活；爬虫类需要 jar，跳过。返回 (ok, 说明, 耗时秒)。"""
     api = str(site.get("api") or "")
     if site.get("type") not in (0, 1) or not looks_http(api):
         return None
@@ -232,6 +243,7 @@ def probe(site, timeout):
     if base.endswith("/"):
         candidates.append(base.rstrip("/") + "?" + q)
     last = ""
+    t0 = time.time()
     for url in candidates:
         try:
             req = Request(url, headers={"User-Agent": UA})
@@ -250,8 +262,8 @@ def probe(site, timeout):
         if body.startswith("<"):
             last = "返回了 HTML"
             continue
-        return True, "ok"
-    return False, last or "不可用"
+        return True, "ok", round(time.time() - t0, 2)
+    return False, last or "不可用", 0
 
 
 def run_probe(sites, workers, timeout):
@@ -310,6 +322,13 @@ def build(cfg_path, out_dir):
     max_jar = int(filters.get("max_jar_sites", 200))
     fetch_timeout = int(filters.get("fetch_timeout", 15))
     block_kw = [k for k in (filters.get("block_keywords") or []) if k]
+    compat = bool(cfg.get("compat"))   # 兼容模式：去掉 ;md5;、补齐字段，适配猫影视/老版壳
+    # 改线路名：把上游的线路名换成你想要的名字（按清洗后的名字匹配）
+    renames = {}
+    for _k, _v in (cfg.get("renames") or {}).items():
+        _from, _to = clean_name(_k), clean_name(_v)
+        if _from and _to:
+            renames[_from] = _to
 
     stats = Stats()
     raw_sites, raw_lives, raw_parses, spiders = [], [], [], []
@@ -377,6 +396,8 @@ def build(cfg_path, out_dir):
         api = clean_api(s.get("api") or "")
         raw_name = s.get("name") or s.get("key") or ""
         name = clean_name(raw_name)
+        if name in renames:
+            name = renames[name]
         if not name or (not api and s.get("type") != 3):
             stats.removed.append({"name": name or "?", "reason": "缺名字或 api"})
             continue
@@ -443,12 +464,21 @@ def build(cfg_path, out_dir):
     # 8) 组装输出
     out = {}
     if chosen_jar:
-        if ";md5;" not in chosen_jar:
+        spider_out = chosen_jar
+        if compat:
+            spider_out = spider_out.split(";md5;")[0]
+            log("  · 兼容模式：spider 去掉 ;md5; 校验后缀")
+        elif ";md5;" not in chosen_jar:
             log("  ! spider 没有 md5 校验，建议补 ';md5;xxx'，否则源更新后可能加载旧 jar")
-        out["spider"] = chosen_jar
+        out["spider"] = spider_out
     out["sites"] = []
     for i, s in enumerate(alive):
         s["key"] = s.get("key") or f"s{i}"
+        if compat:
+            s.setdefault("searchable", 1)
+            s.setdefault("quickSearch", 1)
+            s.setdefault("filterable", 0)
+            s.setdefault("changeable", 0)
         out["sites"].append(s)
     if lives:
         out["lives"] = lives
@@ -467,8 +497,47 @@ def build(cfg_path, out_dir):
         base = f"https://raw.githubusercontent.com/{slug}/main/docs/" if slug else ""
     if base and not base.endswith("/"):
         base += "/"
+
+    # 8.5) 精简版：给猫影视这类旧内核用——条数少、标准接口按实测速度排前面
+    lite_info = None
+    if cfg.get("include_lite", True) and alive:
+        lite_cap = max(10, int(cfg.get("lite_sites", 60)))
+        pop = Counter()
+        for s in raw_sites:
+            if s.get("type") not in (0, 1):
+                pop[norm_api(s.get("api") or "")] += 1
+
+        def speed(s):
+            r = health.get(id(s))
+            return r[2] if r else 99.0
+
+        std = sorted([s for s in alive if s.get("type") in (0, 1)], key=speed)[:12]
+        jar_lines = sorted([s for s in alive if s.get("type") not in (0, 1)],
+                           key=lambda s: -pop.get(norm_api(s.get("api") or ""), 0))
+        keep = (std + jar_lines)[:lite_cap]
+        lite = {}
+        if out.get("spider"):
+            lite["spider"] = out["spider"]
+        lite["sites"] = []
+        for i, s in enumerate(keep):
+            item = dict(s)
+            item["key"] = f"s{i}"
+            lite["sites"].append(item)
+        ll = lives[: max(0, int(cfg.get("lite_lives", 6)))]
+        lp = parses[: max(0, int(cfg.get("lite_parses", 5)))]
+        if ll:
+            lite["lives"] = ll
+        if lp:
+            lite["parses"] = lp
+        with open(os.path.join(out_dir, "tvbox_lite.json"), "w", encoding="utf-8") as f:
+            json.dump(lite, f, ensure_ascii=False, indent=2, separators=(",", ": "))
+        lite_info = {"sites": len(lite["sites"]), "lives": len(ll), "parses": len(lp)}
+        log(f"  · 另出精简版 {len(lite['sites'])} 条 / 直播 {len(ll)} / 解析 {len(lp)} → tvbox_lite.json")
     entries = [{"url": (base + "tvbox.json") if base else "tvbox.json",
                 "name": cfg.get("storehouse_name") or "我的仓库"}]
+    if lite_info and base:
+        entries.append({"url": base + "tvbox_lite.json",
+                        "name": (cfg.get("storehouse_name") or "我的仓库") + "·精简"})
     for name, url in upstreams[: max(0, int(cfg.get("max_upstreams", 4)))]:
         entries.append({"url": url, "name": clean_name(name) or "其他仓库"})
     store_path = os.path.join(out_dir, "storehouse.json")
@@ -486,6 +555,8 @@ def build(cfg_path, out_dir):
         "sources": stats.repos,
         "removed": stats.removed,
     }
+    if lite_info:
+        status["lite"] = lite_info
     with open(os.path.join(out_dir, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=2)
 

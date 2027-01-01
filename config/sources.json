@@ -5,6 +5,14 @@
   "spider": "",
   "spider_repo": "",
   "max_upstreams": 6,
+  "renames": {
+    "搜索 豆瓣": "豆瓣"
+  },
+  "compat": true,
+  "include_lite": true,
+  "lite_sites": 60,
+  "lite_lives": 6,
+  "lite_parses": 5,
   "repos": [
     {
       "id": "gao0825",
